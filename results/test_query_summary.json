@@ -1,0 +1,41 @@
+{
+  "queries": 943,
+  "targets_already_rated": 0,
+  "target_code_leaves_beam_at": {
+    "kept": 229,
+    "step 1": 514,
+    "step 2": 194,
+    "step 3": 3,
+    "step 4": 3
+  },
+  "top10_hits": {
+    "neither": 809,
+    "bert4rec_only": 33,
+    "tiger_only": 69,
+    "both": 32
+  },
+  "already_rated_in_top10_per_query": {
+    "tiger_recent": 1.127253446447508,
+    "tiger_older": 2.464475079533404,
+    "bert4rec_all": 4.430540827147402
+  },
+  "metrics_without_rated": {
+    "tiger": {
+      "Recall@5": 0.088016967126193,
+      "NDCG@5": 0.0553253289751903,
+      "Recall@10": 0.14316012725344646,
+      "NDCG@10": 0.07310401967396994
+    },
+    "bert4rec": {
+      "Recall@5": 0.06256627783669141,
+      "NDCG@5": 0.03905179169500285,
+      "Recall@10": 0.1102863202545069,
+      "NDCG@10": 0.05447452071850294
+    }
+  },
+  "beam_vs_exact": {
+    "queries": 943,
+    "top10_list_differs": 10,
+    "target_rank_differs": 0
+  }
+}

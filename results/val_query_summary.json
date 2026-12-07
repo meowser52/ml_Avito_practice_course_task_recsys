@@ -1,0 +1,35 @@
+{
+  "queries": 943,
+  "targets_already_rated": 0,
+  "target_code_leaves_beam_at": {
+    "kept": 272,
+    "step 1": 457,
+    "step 2": 209,
+    "step 4": 5
+  },
+  "top10_hits": {
+    "neither": 766,
+    "bert4rec_only": 44,
+    "both": 48,
+    "tiger_only": 85
+  },
+  "already_rated_in_top10_per_query": {
+    "tiger_recent": 1.2014846235418877,
+    "tiger_older": 2.4899257688229057,
+    "bert4rec_all": 4.471898197242842
+  },
+  "metrics_without_rated": {
+    "tiger": {
+      "Recall@5": 0.11558854718981973,
+      "NDCG@5": 0.07526961663123025,
+      "Recall@10": 0.19618239660657477,
+      "NDCG@10": 0.10094705543636799
+    },
+    "bert4rec": {
+      "Recall@5": 0.10604453870625663,
+      "NDCG@5": 0.06398980021321399,
+      "Recall@10": 0.17709437963944857,
+      "NDCG@10": 0.0865379869603448
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "model": "tiger",
+  "splits": [
+    "val"
+  ],
+  "seed": 1,
+  "epochs": 20,
+  "config": {
+    "levels": 3,
+    "codebook_size": 256,
+    "latent_dim": 32,
+    "tokenizer_hidden": 128,
+    "tokenizer_steps": 3000,
+    "tokenizer_batch": 1024,
+    "tokenizer_lr": 0.001,
+    "commitment": 0.25,
+    "reset_every": 100,
+    "max_history": 10,
+    "dim": 128,
+    "heads": 4,
+    "ff_dim": 512,
+    "encoder_layers": 2,
+    "decoder_layers": 2,
+    "dropout": 0.1,
+    "inner_dropout": 0.0,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "warmup_fraction": 0.05,
+    "min_lr_ratio": 0.05,
+    "beam_size": 30,
+    "device": "cpu"
+  },
+  "train_minutes": 48.555706876916034,
+  "tokenizer": {
+    "codebook_usage": [
+      256,
+      256,
+      254
+    ],
+    "collision_share": 0.11831153388822829,
+    "max_suffix": 5
+  },
+  "loss_history": [
+    11.869007903991179,
+    6.864625603834374,
+    6.311905969080018,
+    6.132661272614789,
+    6.024007609521329,
+    5.93666998400403,
+    5.86315342754086,
+    5.792336578913643,
+    5.727832931929542,
+    5.659268728544906,
+    5.591355387104149,
+    5.531201120125672,
+    5.465950915827947,
+    5.40252295790857,
+    5.35111838966417,
+    5.3026857907695195,
+    5.265013166886278,
+    5.231037365913126,
+    5.207450430248285,
+    5.1922511275916685
+  ],
+  "metrics": {
+    "val": {
+      "Recall@5": 0.08695652173913043,
+      "NDCG@5": 0.05987369915058702,
+      "Recall@10": 0.1537645811240721,
+      "NDCG@10": 0.08073251112114438
+    }
+  },
+  "eval_seconds": {
+    "val": 151.8808364700526
+  },
+  "environment": {
+    "python": "3.11.13",
+    "torch": "2.7.1+cpu",
+    "device": "cpu",
+    "threads": 8,
+    "machine": "x86_64"
+  }
+}

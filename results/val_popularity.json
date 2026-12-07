@@ -1,0 +1,25 @@
+{
+  "model": "baseline",
+  "splits": [
+    "val"
+  ],
+  "train_minutes": 0.0001386954487922291,
+  "metrics": {
+    "val": {
+      "Recall@5": 0.016967126193001062,
+      "NDCG@5": 0.010726930533412454,
+      "Recall@10": 0.033934252386002124,
+      "NDCG@10": 0.016352137009861396
+    }
+  },
+  "eval_seconds": {
+    "val": 0.0019413079135119915
+  },
+  "environment": {
+    "python": "3.11.13",
+    "torch": "2.7.1+cpu",
+    "device": "cpu",
+    "threads": 8,
+    "machine": "x86_64"
+  }
+}
